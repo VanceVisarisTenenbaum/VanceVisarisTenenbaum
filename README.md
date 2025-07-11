@@ -81,7 +81,7 @@ En el marco de ciencia de datos, proporciona conocimientos sobre buenas práctic
   <img src="https://i.sstatic.net/zHFFO.png" alt="TeX" style="width: 15%;">
 </a>
 <a href="https://es.wikipedia.org/wiki/Markdown">
-  <img src="https://static-00.iconduck.com/assets.00/markdown-icon-256x256-p3zucesn.png" alt="Markdown" style="width: 15%;">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Markdown-mark.svg" alt="Markdown" style="width: 15%;">
 </a>
 
 <h3>Sistemas Operativos</h3>
