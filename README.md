@@ -1,4 +1,4 @@
-<h1 align="center">Hola 👋, soy [Tu nombre]</h1>
+<h1 align="center">Hola 👋</h1>
 <h3 align="center">Data Scientist · Freelance</h3>
 
 <!-- INTRODUCCIÓN: pendiente. Escribe aquí 2 o 3 líneas sobre ti. -->
