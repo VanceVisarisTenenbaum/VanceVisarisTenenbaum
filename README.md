@@ -20,7 +20,7 @@
       <sub><b>scikit-learn</b></sub>
     </td>
     <td align="center" width="120">
-      <img src="assets/icons/pytorch.svg" height="48" alt="PyTorch"><br>
+      <img src="https://raw.githubusercontent.com/gilbarbara/logos/refs/heads/main/logos/pytorch-icon.svg" height="48" alt="PyTorch"><br>
       <sub><b>PyTorch</b></sub>
     </td>
   </tr>
@@ -35,11 +35,11 @@
       <sub><b>PostgreSQL</b></sub>
     </td>
     <td align="center" width="120">
-      <img src="assets/icons/databricks.svg" height="48" alt="Databricks"><br>
+      <img src="https://raw.githubusercontent.com/gilbarbara/logos/refs/heads/main/logos/databricks-icon.svg" height="48" alt="Databricks"><br>
       <sub><b>Databricks</b></sub>
     </td>
     <td align="center" width="120">
-      <img src="assets/icons/azure.svg" height="48" alt="Azure"><br>
+      <img src="https://raw.githubusercontent.com/gilbarbara/logos/refs/heads/main/logos/microsoft-azure.svg" height="48" alt="Azure"><br>
       <sub><b>Azure</b></sub>
     </td>
   </tr>
@@ -54,7 +54,7 @@
       <sub><b>Power BI</b></sub>
     </td>
     <td align="center" width="120">
-      <img src="assets/icons/plotly.svg" height="48" alt="Dash · Plotly"><br>
+      <img src="https://plotly.com/cms/img/8f977c91-7b4e-4367-8228-26fbba2506e4_69e12d6a-fb65-4b6e-8423-9465a29c6028_plotly-logo-sm.png?auto=compress&fm=webp" height="48" alt="Dash · Plotly"><br>
       <sub><b>Dash · Plotly</b></sub>
     </td>
     <td align="center" width="120">
@@ -77,7 +77,7 @@
       <sub><b>CSS</b></sub>
     </td>
     <td align="center" width="120">
-      <img src="assets/icons/javascript.svg" height="48" alt="JavaScript"><br>
+      <img src="https://raw.githubusercontent.com/gilbarbara/logos/refs/heads/main/logos/javascript.svg" height="48" alt="JavaScript"><br>
       <sub><b>JavaScript</b></sub>
     </td>
     <td align="center" width="120">
